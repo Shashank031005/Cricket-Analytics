@@ -1,0 +1,1002 @@
+{
+  "checks": [
+    {
+      "dataset": "ipl",
+      "check": "innings numbers in {1,2} (non super-over)",
+      "status": "pass",
+      "failing": 0,
+      "total": 295557,
+      "note": ""
+    },
+    {
+      "dataset": "ipl",
+      "check": "null date",
+      "status": "pass",
+      "failing": 0,
+      "total": 295732,
+      "note": ""
+    },
+    {
+      "dataset": "ipl",
+      "check": "null batting/bowling team",
+      "status": "pass",
+      "failing": 0,
+      "total": 295732,
+      "note": ""
+    },
+    {
+      "dataset": "ipl",
+      "check": "batting team equals bowling team",
+      "status": "pass",
+      "failing": 0,
+      "total": 295732,
+      "note": ""
+    },
+    {
+      "dataset": "ipl",
+      "check": "null batter or bowler",
+      "status": "pass",
+      "failing": 0,
+      "total": 295732,
+      "note": ""
+    },
+    {
+      "dataset": "ipl",
+      "check": "negative runs_total",
+      "status": "pass",
+      "failing": 0,
+      "total": 295732,
+      "note": ""
+    },
+    {
+      "dataset": "ipl",
+      "check": "runs_total != runs_batter + runs_extras",
+      "status": "pass",
+      "failing": 0,
+      "total": 295732,
+      "note": "penalty runs or source definition"
+    },
+    {
+      "dataset": "ipl",
+      "check": "over decreases within innings",
+      "status": "pass",
+      "failing": 0,
+      "total": 295557,
+      "note": ""
+    },
+    {
+      "dataset": "ipl",
+      "check": "innings with >10 wickets",
+      "status": "pass",
+      "failing": 0,
+      "total": 2480,
+      "note": "source anomaly; innings quarantined"
+    },
+    {
+      "dataset": "ipl",
+      "check": "legal balls above format limit (120)",
+      "status": "warn",
+      "failing": 1,
+      "total": 2480,
+      "note": "source anomaly (limit+1); innings quarantined"
+    },
+    {
+      "dataset": "ipl",
+      "check": "legal_balls_cum decreases",
+      "status": "pass",
+      "failing": 0,
+      "total": 295557,
+      "note": ""
+    },
+    {
+      "dataset": "ipl",
+      "check": "matches with fewer than 2 innings",
+      "status": "warn",
+      "failing": 6,
+      "total": 1243,
+      "note": "abandoned or truncated data"
+    },
+    {
+      "dataset": "ipl",
+      "check": "possible duplicate legal deliveries",
+      "status": "warn",
+      "failing": 102,
+      "total": 295732,
+      "note": "same ball signature"
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "innings numbers in {1,2} (non super-over)",
+      "status": "pass",
+      "failing": 0,
+      "total": 76389,
+      "note": ""
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "null date",
+      "status": "pass",
+      "failing": 0,
+      "total": 76446,
+      "note": ""
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "null batting/bowling team",
+      "status": "pass",
+      "failing": 0,
+      "total": 76446,
+      "note": ""
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "batting team equals bowling team",
+      "status": "pass",
+      "failing": 0,
+      "total": 76446,
+      "note": ""
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "null batter or bowler",
+      "status": "pass",
+      "failing": 0,
+      "total": 76446,
+      "note": ""
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "negative runs_total",
+      "status": "pass",
+      "failing": 0,
+      "total": 76446,
+      "note": ""
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "runs_total != runs_batter + runs_extras",
+      "status": "pass",
+      "failing": 0,
+      "total": 76446,
+      "note": "penalty runs or source definition"
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "over decreases within innings",
+      "status": "pass",
+      "failing": 0,
+      "total": 76389,
+      "note": ""
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "innings with >10 wickets",
+      "status": "pass",
+      "failing": 0,
+      "total": 665,
+      "note": "source anomaly; innings quarantined"
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "legal balls above format limit (120)",
+      "status": "warn",
+      "failing": 1,
+      "total": 665,
+      "note": "source anomaly (limit+1); innings quarantined"
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "legal_balls_cum decreases",
+      "status": "pass",
+      "failing": 0,
+      "total": 76389,
+      "note": ""
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "matches with fewer than 2 innings",
+      "status": "warn",
+      "failing": 3,
+      "total": 334,
+      "note": "abandoned or truncated data"
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "possible duplicate legal deliveries",
+      "status": "warn",
+      "failing": 33,
+      "total": 76446,
+      "note": "same ball signature"
+    },
+    {
+      "dataset": "odi",
+      "check": "innings numbers in {1,2} (non super-over)",
+      "status": "pass",
+      "failing": 0,
+      "total": 1229326,
+      "note": ""
+    },
+    {
+      "dataset": "odi",
+      "check": "null date",
+      "status": "pass",
+      "failing": 0,
+      "total": 1229346,
+      "note": ""
+    },
+    {
+      "dataset": "odi",
+      "check": "null batting/bowling team",
+      "status": "pass",
+      "failing": 0,
+      "total": 1229346,
+      "note": ""
+    },
+    {
+      "dataset": "odi",
+      "check": "batting team equals bowling team",
+      "status": "pass",
+      "failing": 0,
+      "total": 1229346,
+      "note": ""
+    },
+    {
+      "dataset": "odi",
+      "check": "null batter or bowler",
+      "status": "pass",
+      "failing": 0,
+      "total": 1229346,
+      "note": ""
+    },
+    {
+      "dataset": "odi",
+      "check": "negative runs_total",
+      "status": "pass",
+      "failing": 0,
+      "total": 1229346,
+      "note": ""
+    },
+    {
+      "dataset": "odi",
+      "check": "runs_total != runs_batter + runs_extras",
+      "status": "pass",
+      "failing": 0,
+      "total": 1229346,
+      "note": "penalty runs or source definition"
+    },
+    {
+      "dataset": "odi",
+      "check": "over decreases within innings",
+      "status": "pass",
+      "failing": 0,
+      "total": 1229326,
+      "note": ""
+    },
+    {
+      "dataset": "odi",
+      "check": "innings with >10 wickets",
+      "status": "warn",
+      "failing": 1,
+      "total": 4559,
+      "note": "source anomaly; innings quarantined"
+    },
+    {
+      "dataset": "odi",
+      "check": "legal balls above format limit (300)",
+      "status": "warn",
+      "failing": 15,
+      "total": 4559,
+      "note": "source anomaly (limit+1); innings quarantined"
+    },
+    {
+      "dataset": "odi",
+      "check": "legal_balls_cum decreases",
+      "status": "pass",
+      "failing": 0,
+      "total": 1229326,
+      "note": ""
+    },
+    {
+      "dataset": "odi",
+      "check": "matches with fewer than 2 innings",
+      "status": "warn",
+      "failing": 61,
+      "total": 2310,
+      "note": "abandoned or truncated data"
+    },
+    {
+      "dataset": "odi",
+      "check": "possible duplicate legal deliveries",
+      "status": "warn",
+      "failing": 161,
+      "total": 1229346,
+      "note": "same ball signature"
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "innings numbers in {1,2} (non super-over)",
+      "status": "pass",
+      "failing": 0,
+      "total": 129397,
+      "note": ""
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "null date",
+      "status": "pass",
+      "failing": 0,
+      "total": 129397,
+      "note": ""
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "null batting/bowling team",
+      "status": "pass",
+      "failing": 0,
+      "total": 129397,
+      "note": ""
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "batting team equals bowling team",
+      "status": "pass",
+      "failing": 0,
+      "total": 129397,
+      "note": ""
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "null batter or bowler",
+      "status": "pass",
+      "failing": 0,
+      "total": 129397,
+      "note": ""
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "negative runs_total",
+      "status": "pass",
+      "failing": 0,
+      "total": 129397,
+      "note": ""
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "runs_total != runs_batter + runs_extras",
+      "status": "pass",
+      "failing": 0,
+      "total": 129397,
+      "note": "penalty runs or source definition"
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "over decreases within innings",
+      "status": "pass",
+      "failing": 0,
+      "total": 129397,
+      "note": ""
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "innings with >10 wickets",
+      "status": "pass",
+      "failing": 0,
+      "total": 482,
+      "note": "source anomaly; innings quarantined"
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "matches with fewer than 2 innings",
+      "status": "pass",
+      "failing": 0,
+      "total": 241,
+      "note": "abandoned or truncated data"
+    },
+    {
+      "dataset": "t20i",
+      "check": "innings numbers in {1,2} (non super-over)",
+      "status": "pass",
+      "failing": 0,
+      "total": 425119,
+      "note": ""
+    },
+    {
+      "dataset": "t20i",
+      "check": "null date",
+      "status": "pass",
+      "failing": 0,
+      "total": 425119,
+      "note": ""
+    },
+    {
+      "dataset": "t20i",
+      "check": "null batting/bowling team",
+      "status": "pass",
+      "failing": 0,
+      "total": 425119,
+      "note": ""
+    },
+    {
+      "dataset": "t20i",
+      "check": "batting team equals bowling team",
+      "status": "pass",
+      "failing": 0,
+      "total": 425119,
+      "note": ""
+    },
+    {
+      "dataset": "t20i",
+      "check": "null batter or bowler",
+      "status": "pass",
+      "failing": 0,
+      "total": 425119,
+      "note": ""
+    },
+    {
+      "dataset": "t20i",
+      "check": "negative runs_total",
+      "status": "pass",
+      "failing": 0,
+      "total": 425119,
+      "note": ""
+    },
+    {
+      "dataset": "t20i",
+      "check": "runs_total != runs_batter + runs_extras",
+      "status": "pass",
+      "failing": 0,
+      "total": 425119,
+      "note": "penalty runs or source definition"
+    },
+    {
+      "dataset": "t20i",
+      "check": "over decreases within innings",
+      "status": "pass",
+      "failing": 0,
+      "total": 425119,
+      "note": ""
+    },
+    {
+      "dataset": "t20i",
+      "check": "innings with >10 wickets",
+      "status": "warn",
+      "failing": 1,
+      "total": 3684,
+      "note": "source anomaly; innings quarantined"
+    },
+    {
+      "dataset": "t20i",
+      "check": "legal balls above format limit (120)",
+      "status": "warn",
+      "failing": 8,
+      "total": 3684,
+      "note": "source anomaly (limit+1); innings quarantined"
+    },
+    {
+      "dataset": "t20i",
+      "check": "legal_balls_cum decreases",
+      "status": "pass",
+      "failing": 0,
+      "total": 425119,
+      "note": ""
+    },
+    {
+      "dataset": "t20i",
+      "check": "matches with fewer than 2 innings",
+      "status": "pass",
+      "failing": 0,
+      "total": 1842,
+      "note": "abandoned or truncated data"
+    },
+    {
+      "dataset": "t20i",
+      "check": "possible duplicate legal deliveries",
+      "status": "warn",
+      "failing": 121,
+      "total": 425119,
+      "note": "same ball signature"
+    },
+    {
+      "dataset": "odi",
+      "check": "women's matches detected and excluded (>=5 women-only names)",
+      "status": "warn",
+      "failing": 365,
+      "total": 2675,
+      "note": "heuristic from WPL/women's T20 WC player lists; raw file unchanged"
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "women's matches detected and excluded (>=5 women-only names)",
+      "status": "pass",
+      "failing": 0,
+      "total": 241,
+      "note": "heuristic from WPL/women's T20 WC player lists; raw file unchanged"
+    },
+    {
+      "dataset": "t20i",
+      "check": "women's matches detected and excluded (>=5 women-only names)",
+      "status": "pass",
+      "failing": 0,
+      "total": 1842,
+      "note": "heuristic from WPL/women's T20 WC player lists; raw file unchanged"
+    },
+    {
+      "dataset": "ipl",
+      "check": "matches without deliveries",
+      "status": "pass",
+      "failing": 0,
+      "total": 1243,
+      "note": ""
+    },
+    {
+      "dataset": "ipl",
+      "check": "delivery matches missing from match table",
+      "status": "pass",
+      "failing": 0,
+      "total": 1243,
+      "note": ""
+    },
+    {
+      "dataset": "ipl",
+      "check": "duplicate match ids",
+      "status": "pass",
+      "failing": 0,
+      "total": 1243,
+      "note": ""
+    },
+    {
+      "dataset": "ipl",
+      "check": "winner not in team pair",
+      "status": "pass",
+      "failing": 0,
+      "total": 1218,
+      "note": ""
+    },
+    {
+      "dataset": "ipl",
+      "check": "target != innings-1 total + 1",
+      "status": "warn",
+      "failing": 23,
+      "total": 1237,
+      "note": "D/L or revised targets"
+    },
+    {
+      "dataset": "odi",
+      "check": "matches without deliveries",
+      "status": "pass",
+      "failing": 0,
+      "total": 2310,
+      "note": ""
+    },
+    {
+      "dataset": "odi",
+      "check": "delivery matches missing from match table",
+      "status": "pass",
+      "failing": 0,
+      "total": 2310,
+      "note": ""
+    },
+    {
+      "dataset": "odi",
+      "check": "duplicate match ids",
+      "status": "pass",
+      "failing": 0,
+      "total": 2310,
+      "note": ""
+    },
+    {
+      "dataset": "odi",
+      "check": "winner not in team pair",
+      "status": "pass",
+      "failing": 0,
+      "total": 2310,
+      "note": ""
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "matches without deliveries",
+      "status": "pass",
+      "failing": 0,
+      "total": 241,
+      "note": ""
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "delivery matches missing from match table",
+      "status": "pass",
+      "failing": 0,
+      "total": 241,
+      "note": ""
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "duplicate match ids",
+      "status": "pass",
+      "failing": 0,
+      "total": 241,
+      "note": ""
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "winner not in team pair",
+      "status": "pass",
+      "failing": 0,
+      "total": 241,
+      "note": ""
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "target from ball table != innings-1 total + 1 (see odi_wc note Q2)",
+      "status": "warn",
+      "failing": 100,
+      "total": 241,
+      "note": "audited in Phase 0; revised targets suspected"
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "matches without deliveries",
+      "status": "pass",
+      "failing": 0,
+      "total": 334,
+      "note": ""
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "delivery matches missing from match table",
+      "status": "pass",
+      "failing": 0,
+      "total": 334,
+      "note": ""
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "duplicate match ids",
+      "status": "pass",
+      "failing": 0,
+      "total": 334,
+      "note": ""
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "winner not in team pair",
+      "status": "pass",
+      "failing": 0,
+      "total": 324,
+      "note": ""
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "target != innings-1 total + 1",
+      "status": "warn",
+      "failing": 17,
+      "total": 318,
+      "note": "D/L or revised targets"
+    },
+    {
+      "dataset": "t20i",
+      "check": "matches without deliveries",
+      "status": "pass",
+      "failing": 0,
+      "total": 1842,
+      "note": ""
+    },
+    {
+      "dataset": "t20i",
+      "check": "delivery matches missing from match table",
+      "status": "pass",
+      "failing": 0,
+      "total": 1842,
+      "note": ""
+    },
+    {
+      "dataset": "t20i",
+      "check": "duplicate match ids",
+      "status": "pass",
+      "failing": 0,
+      "total": 1842,
+      "note": ""
+    },
+    {
+      "dataset": "t20i",
+      "check": "winner not in team pair",
+      "status": "pass",
+      "failing": 0,
+      "total": 1842,
+      "note": ""
+    },
+    {
+      "dataset": "t20i",
+      "check": "target != innings-1 total + 1",
+      "status": "warn",
+      "failing": 68,
+      "total": 1842,
+      "note": "D/L or revised targets"
+    },
+    {
+      "dataset": "ipl",
+      "check": "match-table innings totals vs delivery sums",
+      "status": "pass",
+      "failing": 0,
+      "total": 1243,
+      "note": ""
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "match-table innings totals vs delivery sums",
+      "status": "pass",
+      "failing": 0,
+      "total": 334,
+      "note": ""
+    },
+    {
+      "dataset": "ipl",
+      "check": "WPL rows remaining after filter",
+      "status": "pass",
+      "failing": 0,
+      "total": 1243,
+      "note": ""
+    },
+    {
+      "dataset": "ipl",
+      "check": "WPL rows in raw file (removed by filter)",
+      "status": "pass",
+      "failing": 0,
+      "total": 1331,
+      "note": "88 WPL matches removed in the filtered view"
+    },
+    {
+      "dataset": "t20_wc",
+      "check": "women's rows in raw file (removed by filter)",
+      "status": "pass",
+      "failing": 0,
+      "total": 523,
+      "note": "189 women's matches removed"
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "current_score != cumulative total_runs",
+      "status": "pass",
+      "failing": 0,
+      "total": 129397,
+      "note": ""
+    },
+    {
+      "dataset": "odi_wc",
+      "check": "balls_bowled != delivery count (counts extras as balls)",
+      "status": "pass",
+      "failing": 0,
+      "total": 129397,
+      "note": "balls_bowled equals delivery index; do not use as legal balls"
+    },
+    {
+      "dataset": "t20i",
+      "check": "innings-1 rows carrying Target Score (future info)",
+      "status": "warn",
+      "failing": 1842,
+      "total": 1842,
+      "note": "excluded from features"
+    },
+    {
+      "dataset": "test",
+      "check": "batting card match ids missing from matches",
+      "status": "pass",
+      "failing": 0,
+      "total": 101574,
+      "note": ""
+    },
+    {
+      "dataset": "test",
+      "check": "bowling card match ids missing from matches",
+      "status": "pass",
+      "failing": 0,
+      "total": 49120,
+      "note": ""
+    },
+    {
+      "dataset": "test",
+      "check": "fow card match ids missing from matches",
+      "status": "pass",
+      "failing": 0,
+      "total": 78728,
+      "note": ""
+    },
+    {
+      "dataset": "test",
+      "check": "partnership card match ids missing from matches",
+      "status": "pass",
+      "failing": 0,
+      "total": 81223,
+      "note": ""
+    },
+    {
+      "dataset": "test",
+      "check": "duplicate match ids",
+      "status": "pass",
+      "failing": 0,
+      "total": 2537,
+      "note": ""
+    },
+    {
+      "dataset": "test",
+      "check": "batsman ids not in players_info.player_id",
+      "status": "warn",
+      "failing": 155,
+      "total": 101574,
+      "note": "unmapped ids keep raw id"
+    },
+    {
+      "dataset": "test",
+      "check": "negative runs in batting card",
+      "status": "pass",
+      "failing": 0,
+      "total": 101574,
+      "note": ""
+    },
+    {
+      "dataset": "test",
+      "check": "innings with >10 wickets in FoW",
+      "status": "pass",
+      "failing": 0,
+      "total": 9041,
+      "note": ""
+    },
+    {
+      "dataset": "test",
+      "check": "partnership balls negative",
+      "status": "pass",
+      "failing": 0,
+      "total": 81223,
+      "note": ""
+    },
+    {
+      "dataset": "test",
+      "check": "unparseable start date",
+      "status": "pass",
+      "failing": 0,
+      "total": 2537,
+      "note": ""
+    },
+    {
+      "dataset": "test",
+      "check": "balls faced missing (era dependent)",
+      "status": "warn",
+      "failing": 33231,
+      "total": 101574,
+      "note": "missing share by decade: {1870: 0.72, 1880: 0.806, 1890: 0.988, 1900: 0.968, 1910: 0.649, 1920: 0.719, 1930: 0.729, 1940: 0.737, 1950: 0.938, 1960: 0.745, 1970: 0.395, 1980: 0.215, 1990: 0.114, 2000: 0.113, 2010: 0.102, 2020: 0.107}"
+    },
+    {
+      "dataset": "test",
+      "check": "female records in players_info",
+      "status": "warn",
+      "failing": 1,
+      "total": 6701,
+      "note": "review before player analysis"
+    }
+  ],
+  "men_only_rows_written": {
+    "ipl.matches": 1243,
+    "ipl.players": 809,
+    "ipl.team_names": 19,
+    "ipl.batting": 2957,
+    "ipl.bowling": 2200,
+    "ipl.teams_season": 166,
+    "ipl.team_phase_season": 498,
+    "ipl.venues": 41,
+    "t20_wc.matches": 334,
+    "t20_wc.batting": 1689,
+    "t20_wc.bowling": 1195,
+    "t20_wc.teams_season": 144,
+    "t20_wc.editions": 10,
+    "t20_wc.venues": 44,
+    "t20_wc.players": 903
+  },
+  "overlap": {
+    "odi_wc in odi": {
+      "children": 241,
+      "found": 202
+    },
+    "t20_wc in t20i": {
+      "children": 334,
+      "found": 221
+    }
+  },
+  "venue_mapping": {
+    "ipl": {
+      "matched": 31,
+      "probable": 0,
+      "review": 1,
+      "unmatched": 4
+    },
+    "odi": {
+      "matched": 178,
+      "probable": 9,
+      "review": 62,
+      "unmatched": 41
+    },
+    "odi_wc": {
+      "matched": 50,
+      "probable": 3,
+      "review": 4,
+      "unmatched": 9
+    },
+    "t20_wc": {
+      "matched": 35,
+      "probable": 0,
+      "review": 7,
+      "unmatched": 0
+    },
+    "t20i": {
+      "matched": 139,
+      "probable": 6,
+      "review": 26,
+      "unmatched": 12
+    },
+    "test": {
+      "matched": 79,
+      "probable": 4,
+      "review": 31,
+      "unmatched": 38
+    }
+  },
+  "venue_attribute_validation": {
+    "geo_validated": 44,
+    "boundary_validated": 33,
+    "pitch_validated": 44
+  },
+  "player_mapping": {
+    "odi": {
+      "ambiguous": 4,
+      "linked_name_only": 885,
+      "unlinked": 913
+    },
+    "odi_wc": {
+      "ambiguous": 1,
+      "linked_name_only": 450,
+      "unlinked": 248
+    },
+    "t20i": {
+      "ambiguous": 3,
+      "linked_name_only": 948,
+      "unlinked": 2164
+    },
+    "test": {
+      "ambiguous": 254,
+      "linked_name_only": 1064,
+      "unlinked": 5383
+    }
+  },
+  "matches_by_dataset": {
+    "ipl": 1243,
+    "odi": 2310,
+    "odi_wc": 241,
+    "t20_wc": 334,
+    "t20i": 1842,
+    "test": 2537
+  },
+  "chase_labels": {
+    "ipl": {
+      "valid": 1218,
+      "rate": 0.5468
+    },
+    "odi": {
+      "valid": 2249,
+      "rate": 0.4731
+    },
+    "odi_wc": {
+      "valid": 241,
+      "rate": 0.4025
+    },
+    "t20_wc": {
+      "valid": 324,
+      "rate": 0.5031
+    },
+    "t20i": {
+      "valid": 1842,
+      "rate": 0.5038
+    },
+    "test": {
+      "valid": 0,
+      "rate": NaN
+    }
+  }
+}

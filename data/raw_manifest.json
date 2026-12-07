@@ -1,0 +1,133 @@
+{
+  "created_utc": "2026-12-07T15:09:27+00:00",
+  "files": {
+    "datasets/test/test_Matches_Data.csv": {
+      "bytes": 1313294,
+      "sha256": "baafb7169e7e2c969ef75729c7baeb16ad71065a17f11ac358fe84e0b19b8f0d"
+    },
+    "datasets/test/test_Batting_Card.csv": {
+      "bytes": 6575713,
+      "sha256": "32a0ba842dc8e302635a53ebc33c9ec788641d3d67fc9beec3a4ce00325921d5"
+    },
+    "datasets/test/test_Bowling_Card.csv": {
+      "bytes": 3267336,
+      "sha256": "30b79f4cefc466cb1b2318fafe190f31647ed5157039eab631df6b028f2f9e86"
+    },
+    "datasets/test/test_Fow_Card.csv": {
+      "bytes": 3056569,
+      "sha256": "93936622763cc074dc761dba9718b1e3d08ed685b33f11639b00ecafd4b23d10"
+    },
+    "datasets/test/test_Partnership_Card.csv": {
+      "bytes": 4489000,
+      "sha256": "900741cbe8cf057882e1e95334b0c5952d88b6608b78084d86559eff74741bf9"
+    },
+    "datasets/test/players_info.csv": {
+      "bytes": 2038343,
+      "sha256": "c0b1e45827bf6a77f7aabf3da64b1cac3c795c2e99645233aa73fd59c333f3c7"
+    },
+    "datasets/ipl/deliveries.csv": {
+      "bytes": 74940767,
+      "sha256": "97c6983d4461fc661e7b270605f32379ec8cc6824dee9968838579a14a5fdd21"
+    },
+    "datasets/ipl/matches.csv": {
+      "bytes": 419331,
+      "sha256": "85c8a3d2e781a9666084e7cf05ccf1e6add380583ee775507e5d10852a09be6a"
+    },
+    "datasets/ipl/players.csv": {
+      "bytes": 70554,
+      "sha256": "45b8ffa92c4b697b4986b5877b93cd1448503764bf0aaf9ee1dca7661ef66f48"
+    },
+    "datasets/ipl/team_names.csv": {
+      "bytes": 1421,
+      "sha256": "0ef9a36323e6f1ea4d96b943e7a111519ed4c022e3c9ac8b79e474097fb22943"
+    },
+    "datasets/ipl/batting.csv": {
+      "bytes": 266634,
+      "sha256": "5fc83d6709a0ba6b3b5b0ac5224be5710f7be2707d7e82cc85599b303e23ed78"
+    },
+    "datasets/ipl/bowling.csv": {
+      "bytes": 222507,
+      "sha256": "c708573768701a87584aea79ec9d9ea9b60333e1505067203b0266ab75d297dd"
+    },
+    "datasets/ipl/teams_season.csv": {
+      "bytes": 15104,
+      "sha256": "e6696aaf3e6132802550aa463c32b109473a3cb80f83845c161399dec67e5a91"
+    },
+    "datasets/ipl/team_phase_season.csv": {
+      "bytes": 43803,
+      "sha256": "30cca09d64c418be6f54a3700ddb0ab4725a964270b94359c1929a8e3a3932d2"
+    },
+    "datasets/ipl/venues.csv": {
+      "bytes": 4395,
+      "sha256": "e2001eb87eb78082f951abe08dbc6267aaa89757af58bdefc82777a669b965e0"
+    },
+    "datasets/ipl/data_dictionary.csv": {
+      "bytes": 17436,
+      "sha256": "fd918ccf983fe517e1330c96fcb83f1763bf9321849a835e3a3ab5d087a59333"
+    },
+    "datasets/ipl/changelog.csv": {
+      "bytes": 348,
+      "sha256": "b35bd0865dfb067d15a3185622a95be9287ef8724d69f77c1dac3a55a14cfbd6"
+    },
+    "datasets/odi/ODI_ball_by_ball_updated.csv": {
+      "bytes": 177000424,
+      "sha256": "de311562c114d011f00f1ae956c1bd7ca390ba567c9cb9c5f5a90aa1758d767d"
+    },
+    "datasets/odi_wc/Match_Dataset.csv": {
+      "bytes": 81232,
+      "sha256": "27bfa0ea582c695f02b0321dc980348d4d651e6999f811b80ce4fa61e7d52561"
+    },
+    "datasets/odi_wc/Ball_by_Ball Dataset.csv": {
+      "bytes": 18486607,
+      "sha256": "0fe4b55643bdb23d12e51e0fffa5b2d6d720fcad2919d2b2ad113962ef21e7b8"
+    },
+    "datasets/t20i/ball_by_ball_it20.csv": {
+      "bytes": 72501997,
+      "sha256": "8a9a0b2371ff6207f7544291d1d9bb211d0027acc72dccdde0ab765277577c34"
+    },
+    "datasets/t20_wc/deliveries.csv": {
+      "bytes": 29223583,
+      "sha256": "9690a7b86216dc7c72ef8da75dd452cb6c30d00830b68c27a670335d020fba07"
+    },
+    "datasets/t20_wc/matches.csv": {
+      "bytes": 156825,
+      "sha256": "53a46b2f9970eae09d90491e9203d00c52196cb3c70b20238b14d8bab2475363"
+    },
+    "datasets/t20_wc/batting.csv": {
+      "bytes": 241002,
+      "sha256": "c83431e56deac9bd65eb8c7f4acd3ccb979004fef48af9e8ff3ffb8836ae6c31"
+    },
+    "datasets/t20_wc/bowling.csv": {
+      "bytes": 187049,
+      "sha256": "090c9cdd304da82a15e50ffdaff01914b0fe48eacba5ea52ddbbac130658ff71"
+    },
+    "datasets/t20_wc/teams_season.csv": {
+      "bytes": 19195,
+      "sha256": "267ebb4ed05a70655214d565ec660ee30f6586ccb5913bf5995ef7542ebcd351"
+    },
+    "datasets/t20_wc/editions.csv": {
+      "bytes": 1857,
+      "sha256": "db288d99907e8c2b1f73a56af2c92a6cbacccb80683048a53bdb018f2c4d7acf"
+    },
+    "datasets/t20_wc/venues.csv": {
+      "bytes": 7991,
+      "sha256": "59c8fd2608bb9c9a07d4befd63d60d8480fca1015531e6138f0c33dc0917e035"
+    },
+    "datasets/t20_wc/players.csv": {
+      "bytes": 85349,
+      "sha256": "80a7a5e6792f2cae77e50c5ca364c8532e2c1375865fae7cfb085c80e2e4d2bb"
+    },
+    "datasets/t20_wc/data_dictionary.csv": {
+      "bytes": 16267,
+      "sha256": "a03a283b17e2f03cca32254e3add86de778ae02460c641ff2a1b37d3bf19435a"
+    },
+    "datasets/t20_wc/changelog.csv": {
+      "bytes": 199,
+      "sha256": "3b180dbb6ebfc7443eac8d5609597a64922ee96aa19170363195fe475caad4c6"
+    },
+    "datasets/venues/venues_master.csv": {
+      "bytes": 41597,
+      "sha256": "f1d6112ef8fbf7c19721eb300861947461c51a4951fe13954823d415b491b566"
+    }
+  }
+}

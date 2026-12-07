@@ -1,0 +1,1 @@
+{"label": "ODI", "matches": 2310, "deliveries": 1229346, "super_over_deliveries": 20, "columns": 22, "teams": 28, "batters": 1738, "bowlers": 1335, "venues_raw": 290, "date_min": "2002-12-29", "date_max": "2023-06-09", "missing_share": {"batter_id": 1.0, "bowler_id": 1.0, "wicket_kind": 0.9728, "player_out": 0.9728}, "duplicate_rows": 1167, "format": "ODI"}

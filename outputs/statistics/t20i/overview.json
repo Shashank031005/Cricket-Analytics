@@ -1,0 +1,1 @@
+{"label": "T20I", "matches": 1842, "deliveries": 425119, "super_over_deliveries": 0, "columns": 22, "teams": 96, "batters": 2899, "bowlers": 2156, "venues_raw": 183, "date_min": "2005-02-17", "date_max": "2023-08-22", "missing_share": {"batter_id": 1.0, "bowler_id": 1.0, "wicket_kind": 0.9443, "player_out": 0.9443}, "duplicate_rows": 879, "format": "T20"}

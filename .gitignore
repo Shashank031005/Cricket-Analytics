@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+datasets/
+data/processed/*
+data/integrated/*
+data/features/*
+data/transactions/*
+!data/**/.gitkeep
+outputs/logs/*
+!outputs/logs/.gitkeep
+node_modules/
+.env
+.env.example
+*.csv

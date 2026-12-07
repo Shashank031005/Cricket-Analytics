@@ -1,0 +1,1 @@
+{"label": "IPL", "matches": 1243, "deliveries": 295732, "super_over_deliveries": 175, "columns": 22, "teams": 15, "batters": 738, "bowlers": 577, "venues_raw": 36, "date_min": "2008-04-18", "date_max": "2026-05-31", "missing_share": {"legal_balls_cum": 0.0006, "wicket_kind": 0.9503, "player_out": 0.9503}, "duplicate_rows": 528, "format": "T20"}
